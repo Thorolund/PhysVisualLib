@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Tester/Tester.vcxproj" Id="207218f4-43c1-422d-96de-71dc1e2725f2" />
+  <Project Path="PhysVisualLib.vcxproj" Id="609f01e6-1f1b-46f6-9624-1396a45bc8eb" />
+</Solution>
